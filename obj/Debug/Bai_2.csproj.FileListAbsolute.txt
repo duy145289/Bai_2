@@ -1,0 +1,8 @@
+C:\Users\nduy1\OneDrive\Máy tính\cisco\Bai_2\bin\Debug\Bai_2.exe.config
+C:\Users\nduy1\OneDrive\Máy tính\cisco\Bai_2\bin\Debug\Bai_2.exe
+C:\Users\nduy1\OneDrive\Máy tính\cisco\Bai_2\bin\Debug\Bai_2.pdb
+C:\Users\nduy1\OneDrive\Máy tính\cisco\Bai_2\obj\Debug\Bai_2.csproj.AssemblyReference.cache
+C:\Users\nduy1\OneDrive\Máy tính\cisco\Bai_2\obj\Debug\Bai_2.csproj.CoreCompileInputs.cache
+C:\Users\nduy1\OneDrive\Máy tính\cisco\Bai_2\obj\Debug\Bai_2.exe
+C:\Users\nduy1\OneDrive\Máy tính\cisco\Bai_2\obj\Debug\Bai_2.pdb
+C:\Users\nduy1\OneDrive\Máy tính\cisco\Bai_2\obj\Debug\Bai_2.exe.config
